@@ -1,1 +1,17 @@
-body{font-family:Georgia,serif;margin:0;background:#F8F2E3;color:#333;line-height:1.7}header{background:#2c3e50;color:#fff;padding:20px;text-align:center}nav a{color:#fff;text-decoration:none;margin:0 12px;font-weight:bold}main{max-width:1000px;margin:auto;padding:30px}footer{background:#2c3e50;color:#fff;text-align:center;padding:15px;margin-top:40px}.hero-small{background:#e8e1d1;padding:30px;text-align:center}.card{background:#fff;padding:20px;margin:20px 0;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,.1)}
+body{font-family:Georgia,serif;margin:0;background:#F8F2E3;color:#333;line-height:1.7}header{background:#2c3e50;color:#fff;padding:20px;text-align:center}nav a{color:#fff;text-decoration:none;margin:0 12px;font-weight:bold}main{max-width:1000px;margin:auto;padding:30px}footer{background:#2c3e50;color:#fff;text-align:center;padding:15px;margin-top:40px}.hero-small{background:#e8e1d1;padding:30px;text-align:center}.card{background:#fff;padding:20px;margin:20px 0;border-radius:8px;box-shadow:0 2px 5px rgba(0,0,0,.1)}/* Navigation Menu */
+nav {
+    background: #2c3e50;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #f4d03f;
+}
