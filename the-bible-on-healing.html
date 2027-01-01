@@ -1,10 +1,25 @@
 <!DOCTYPE html>
 <html lang="en"><head><body id="top">
-<header>
+ <style>
+    /* Homepage-specific layout; keeps the existing site stylesheet intact. */
+    .home-content { max-width: 900px; margin: 30px auto; padding: 25px 32px; box-sizing: border-box; }
+    .home-content h2, .home-content h3 { color: #2c3e50; }
+    .home-content h2 { text-align: center; }
+    .feature { background: #fff; border: 1px solid #e4d9b8; border-top: 4px solid #b28c3b; border-radius: 8px; padding: 25px; margin: 32px 0; text-align: center; box-shadow: 0 2px 6px rgba(0,0,0,.07); }
+    .feature h2 { margin-top: 0; }
+    .news-button { display: inline-block; background: #2c3e50; color: #fff; padding: 12px 22px; border-radius: 5px; font-weight: bold; text-decoration: none; margin-top: 10px; }
+    .news-button:hover, .news-button:focus-visible { background: #39546e; color: #f4d03f; }
+    .closing-note { text-align: center; font-style: italic; margin: 30px 0; }
+    .back-to-top { text-align: center; margin: 30px 0; }
+    .back-to-top a { color: #2c3e50; font-weight: bold; }
+    @media (max-width: 600px) { .home-content { padding: 18px 20px; } .feature { padding: 20px 16px; } nav { line-height: 2.2; } }
+  </style>
+    <header>
     <h1>Salvation Window Closing</h1>
     <p>It's Never Too Late For Grace...Until It Is.</p>
   </header>
-  <nav aria-label="Main navigation">
+  
+    <nav aria-label="Main navigation">
     <a href="index.html">Home</a>
     <a href="gospel.html">The Gospel</a>
     <a href="about.html">About Us</a>
