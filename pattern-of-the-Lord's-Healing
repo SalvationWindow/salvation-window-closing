@@ -1,3 +1,5 @@
+<!DOCTYPE html>
+<html lang="en"><head><body id="top">
 <header>
     <h1>Salvation Window Closing</h1>
     <p>It's Never Too Late For Grace...Until It Is.</p>
@@ -9,6 +11,7 @@
     <a href="contact.html">Contact</a>
     <a href="https://salvationwindow.github.io/His-Kingdom-Is-Coming/" target="_blank" rel="noopener noreferrer">News Watch</a>
   </nav>
+  <main class="home-content">
 <p><center><h2><font color="#ff6a6a"><b>Pattern of the Lord's Healing of the Physical Body</font></h2></p>
 <p><h4><font color="#8b3a3a">From the passion translation (TPT) (Over 90 verses (not repeated)</font></h4></p>
 
@@ -81,3 +84,9 @@ uk 22:50  Just then, one of the disciples swung his sword at the high priest’
 <p>James 5:14  Are there any sick among you? Then ask the elders of the church to come and pray over the sick and anoint them with oil in the name of our Lord. James 5:15  And the prayer of faith will heal the sick and the Lord will raise them up, and if they have committed sins they will be forgiven. </p>
 <p>James_5:16  Confess and acknowledge how you have offended one another and then pray for one another to be instantly healed, for tremendous power is released through the passionate, heartfelt prayer of a godly believer!</p>
 <p>1Peter_2:24  He himself carried our sins in his body on the cross so that we would be dead to sin and live for righteousness. Our instant healing flowed from his wounding.</p>
+<p class="back-to-top"><a href="#top">&uarr; Back to Top of Page</a></p>
+  </main>
+  <footer><p>&copy; <span id="year">2026</span> Salvation Window Closing</p></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
